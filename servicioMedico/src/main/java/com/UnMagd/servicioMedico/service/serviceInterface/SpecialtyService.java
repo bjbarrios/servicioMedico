@@ -1,5 +1,11 @@
 package com.UnMagd.servicioMedico.service.serviceInterface;
 
-public interface SpecialtyService {
+import java.util.List;
 
+import com.UnMagd.servicioMedico.dtos.SpecialtyDtos.CreateSpecialtyRequest;
+import com.UnMagd.servicioMedico.dtos.SpecialtyDtos.SpecialtyResponse;
+
+public interface SpecialtyService {
+    SpecialtyResponse create(CreateSpecialtyRequest request);
+    List<SpecialtyResponse> listAll();
 }

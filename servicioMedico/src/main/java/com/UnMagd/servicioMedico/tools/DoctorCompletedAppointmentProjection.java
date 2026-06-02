@@ -1,5 +1,9 @@
 package com.UnMagd.servicioMedico.tools;
 
-public class DoctorCompletedAppointmentProjection {
+import java.util.UUID;
 
+public interface DoctorCompletedAppointmentProjection {
+    UUID getDoctorId();
+    String getName();
+    Long getCompletedAppointments();
 }

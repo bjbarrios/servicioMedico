@@ -1,5 +1,6 @@
 package enums;
 
-public enum patientStatus {
-
+public enum PatientStatus {
+    ACTIVE,
+    INACTIVE
 }

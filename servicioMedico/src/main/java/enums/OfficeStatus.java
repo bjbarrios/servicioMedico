@@ -1,5 +1,9 @@
 package enums;
 
-public enum officeStatus {
+public enum OfficeStatus {
+    ACTIVE,
+    INACTIVE,
+    MAINTENANCE,
+    CLOSED
 
 }

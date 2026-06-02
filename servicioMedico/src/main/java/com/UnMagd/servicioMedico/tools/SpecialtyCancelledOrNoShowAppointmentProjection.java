@@ -1,5 +1,9 @@
 package com.UnMagd.servicioMedico.tools;
 
-public class SpecialtyCancelledOrNoShowAppointmentProjection {
+import java.util.UUID;
 
+public interface SpecialtyCancelledOrNoShowAppointmentProjection {
+    UUID getSpecialtyId();
+    String getTitle();
+    Long getCancelledOrNoShowAppointment();
 }

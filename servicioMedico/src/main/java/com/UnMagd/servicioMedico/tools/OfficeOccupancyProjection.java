@@ -1,5 +1,10 @@
 package com.UnMagd.servicioMedico.tools;
 
-public class OfficeOccupancyProjection {
+import java.util.UUID;
 
+public interface OfficeOccupancyProjection {
+    UUID getOfficeId();
+    String getName();
+    String getLocation();
+    Long getOccupiedInMinutes();
 }

@@ -1,5 +1,9 @@
 package enums;
 
-public enum appointmentStatus {
-
+public enum AppointmentStatus {
+    SCHEDULED,
+    COMPLETED,
+    CANCELLED,
+    NO_SHOW,
+    CONFIRMED
 }
